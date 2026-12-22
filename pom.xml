@@ -9,7 +9,7 @@
 		<version>34.1.0</version>
 		<relativePath />
 	</parent>
-	<groupId>com.mycompany</groupId>
+	<groupId>fr.sorbonne-universite</groupId>
 	<artifactId>BackgroundRemoval</artifactId>
 	<version>0.1.0-SNAPSHOT</version>
 	<name>Background Removal</name>

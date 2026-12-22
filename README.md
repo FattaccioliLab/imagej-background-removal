@@ -27,7 +27,7 @@ You can add our update site [[here](https://sites.imagej.net/FattaccioliLab/)](h
 
 From the project folder with Maven :
 ```bash
-cd  Background-Removal-Plugin---ImageJ
+cd  imagej-background-removal
 ```
 ```bash
 mvn clean package -Denforcer.skip=true
